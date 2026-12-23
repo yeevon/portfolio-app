@@ -1,7 +1,7 @@
 {
   "agents": {
     "opencode": {
-      "command": ["env", "XDG_CONFIG_HOME=/tmp/claude-1000/s/467995025457/scratchpad/xdg", "opencode", "run", "--dir", "{workdir}", "{prompt}"],
+      "command": ["env", "XDG_CONFIG_HOME=/tmp/claude-1000/s/467995025457/scratchpad/xdg", "opencode", "run", "--standalone", "{prompt}"],
       "cwd": "{workdir}"
     }
   },
