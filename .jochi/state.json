@@ -4,7 +4,7 @@
   "params": {},
   "agent": "opencode",
   "branch": "jochi/run-002",
-  "step_id": "build",
+  "step_id": "review",
   "steps": {
     "content": {
       "status": "passed",
@@ -29,10 +29,17 @@
       "failure_counts": {}
     },
     "build": {
-      "status": "pending",
+      "status": "passed",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [],
+      "attempt_history": [
+        {
+          "pass": 3,
+          "agent": "opencode",
+          "exit_code": 0,
+          "outcome": "pass"
+        }
+      ],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
@@ -47,7 +54,7 @@
       "failure_counts": {}
     }
   },
-  "passes": 2,
+  "passes": 3,
   "stop_reason": null,
   "finished": false,
   "start_ref": [
