@@ -43,6 +43,45 @@ class Page(HTMLParser):
                 self.h1.append(data)
 
 
+def layout(page, names, css, fail):
+    """Structure and styling rules from the design direction that a script can verify."""
+    for tag in ('header', 'main', 'footer'):
+        if tag not in names:
+            fail('layout', f'Add a <{tag}> element')
+    if 'header' in names and 'h1' in names and names.index('header') > names.index('h1'):
+        fail('layout', 'The <h1> must be inside the <header>')
+    if 'nav' in names and 'ul' not in names[names.index('nav'):names.index('nav') + 4]:
+        fail('layout', 'The <nav> must hold a <ul> of links')
+    levels = [int(t[1]) for t in names if re.fullmatch(r'h[1-6]', t)]
+    for before, after in zip(levels, levels[1:]):
+        if after > before + 1:
+            fail('headings', f'Heading levels must not skip: an h{after} follows an h{before}')
+            break
+    if 'h2' not in names or names.count('h2') < 5:
+        fail('headings', 'Each of the five sections needs its own <h2>')
+    classes = {c for _, a in page.tags for c in (a.get('class') or '').split()}
+    ids = set(page.ids)
+    present = set(names)
+    dead = []
+    stripped = re.sub(r'/\*.*?\*/', '', css, flags=re.S)
+    for block in re.findall(r'([^{}]+)\{', stripped):
+        if block.strip().startswith('@'):
+            continue
+        for selector in block.split(','):
+            for kind, name in re.findall(r'([.#]?)([A-Za-z][\w-]*)', re.sub(r'::?[\w-]+(\([^)]*\))?|\[[^\]]*\]', '', selector)):
+                if (kind == '.' and name not in classes) or (kind == '#' and name not in ids) or (kind == '' and name not in present and name not in ('root', 'html') and re.search(r'[\s>+~]', selector.strip())):
+                    dead.append(selector.strip())
+                    break
+    if dead:
+        fail('dead-css', f'These CSS selectors match nothing in index.html: {", ".join(sorted(set(dead))[:5])}')
+    if not re.search(r':root\s*\{[^}]*--[\w-]+\s*:', stripped) or 'var(--' not in stripped:
+        fail('css', 'Define colors and spacing as custom properties in :root and use them with var(--...)')
+    if not re.search(r'@media[^{]*print', stripped):
+        fail('css', 'Add an @media print rule')
+    if ':focus' not in stripped:
+        fail('css', 'Links need a visible :focus or :focus-visible style')
+
+
 def main():
     findings = []
 
@@ -110,6 +149,7 @@ def main():
     extra = sorted({n for n in re.findall(r'\d[\d,.]*\+?%?', shown) if n.rstrip('.,') not in allowed})
     if extra:
         fail('facts', f'Numbers on the page that are not in the resume: {", ".join(extra[:6])}')
+    layout(page, names, css, fail)
     if '@media' not in css:
         fail('css', 'styles.css needs a responsive @media rule')
     if 'prefers-color-scheme' not in css:

@@ -27,6 +27,17 @@
         "site/styles.css"
       ],
       "check": "python3 -B checks/check_build.py"
+    },
+    {
+      "id": "review",
+      "after": [
+        "build"
+      ],
+      "prompt": "prompts/review.md",
+      "writes": [
+        "reviews/build.json"
+      ],
+      "check": "python3 -B checks/check_review.py"
     }
   ]
 }
