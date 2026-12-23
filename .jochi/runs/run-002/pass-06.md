@@ -1,0 +1,1 @@
+I'll read the content.json file to extract the portfolio data, then create/fix the HTML and CSS files to address the three issues: orphaned CSS selectors, shared column structure, and accessibility standards.
