@@ -1,0 +1,189 @@
+{
+  "name": "Jose de Lima",
+  "headline": "Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing",
+  "location": "Houston, TX",
+  "summary": "I'm a senior QA engineer with 20+ years of software testing experience across unit, integration, system, regression and user acceptance testing. Since 2011, I've built C# Selenium WebDriver and NUnit automation for database-driven web applications, most recently creating a reusable framework with CI/CD that cut regression cycle time 60%. I write repeatable tests that run in CI with Jenkins and GitLab CI, test APIs and services with Postman and SoapUI, and validate database impacts with SQL across SQL Server, Oracle and MySQL.",
+  "contact": {
+    "email": "delimajm@gmail.com",
+    "linkedin": "linkedin.com/in/jose-de-lima-aa8a5a23"
+  },
+  "experience": [
+    {
+      "title": "Lead Automation Engineer",
+      "company": "S-Nimbus (DoD contract)",
+      "dates": "Oct 2024 – Sep 2026",
+      "highlights": [
+        "Gave 30+ applications automatic API and UI validation on every deployment by designing and coding reusable Java Selenium automation frameworks and integrating them into Jenkins and GitLab CI pipelines.",
+        "Cut UI suite run time 25% by moving checks out of the UI and down to the API and unit layers, where they run faster and more reliably.",
+        "Gave stakeholders real-time quality status by standardizing defect tracking and QA reporting through TestRail and Jira integration.",
+        "Drove system, process and data issues to resolution by performing root-cause analysis and coordinating fixes with development teams.",
+        "Led a six-person engineering team while staying hands-on with framework code, debugging, pipeline design and code review.",
+        "Flagged defects, standards violations and risk before human review by building an LLM-assisted first-pass code review into CI/CD merge workflows."
+      ]
+    },
+    {
+      "title": "Senior QA Automation Engineer",
+      "company": "Systems Integration & Development (DoD contract)",
+      "dates": "Jan 2023 – Oct 2024",
+      "highlights": [
+        "Cut regression cycle time 60% by designing and writing a reusable C# Selenium and NUnit framework from scratch with CI/CD built in.",
+        "Validated REST APIs, data contracts and business workflows end to end with Postman and SoapUI, then confirmed SQL Server state across DEV, TEST and UAT.",
+        "Caught cross-environment data discrepancies by verifying data integrity across DEV, TEST, UAT and PROD with SQL and escalating mismatches to the owning teams.",
+        "Cut new engineer ramp-up time 50% by writing onboarding and technical documentation for the framework.",
+        "Led a two-person QA team covering automation, API testing and database validation, partnering with government stakeholders on systems where compliance, data integrity and traceability were critical."
+      ]
+    },
+    {
+      "title": "QA Engineer",
+      "company": "USAA",
+      "dates": "Jan 2017 – Jan 2023",
+      "highlights": [
+        "Reduced manual regression 70% on enterprise lending systems by building CI/CD-integrated JavaScript automation with WebdriverIO, where correctness and auditability were regulatory requirements.",
+        "Let business users check environment readiness and trigger selected regression suites themselves by building a regression status dashboard and web UI.",
+        "Helped program stakeholders make release calls by reviewing and prioritizing production defects with them, weighing severity, business impact, release risk and engineering capacity.",
+        "Kept defect management and release validation on track by managing an eight-person distributed QA team, and brought 12 delivery teams onto common automation standards by training them on framework usage.",
+        "Gave developers request-level timing data for slow screens by capturing mobile app traffic with Charles Proxy and measuring API response performance."
+      ]
+    },
+    {
+      "title": "QA Engineer",
+      "company": "CAMP Systems International",
+      "dates": "2014 – 2016",
+      "highlights": [
+        "Helped set the automation strategy for enterprise aviation maintenance software by evaluating tooling, building C# Selenium and NUnit coverage with SQL data validation, and running SIT, regression and post-implementation testing with Jira/Zephyr traceability."
+      ]
+    },
+    {
+      "title": "Senior SQA Analyst",
+      "company": "Kerzner International",
+      "dates": "2011 – 2014",
+      "highlights": [
+        "Served as project QA lead and point of contact by writing test plans, coordinating SIT, UAT and post-implementation testing, developing C# Selenium regression automation, and building a web tool UAT testers used to validate data in UAT and staging."
+      ]
+    },
+    {
+      "title": "Earlier roles",
+      "company": "TracFone Wireless / Amov International",
+      "dates": "2004 – 2010",
+      "highlights": [
+        "Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov International (2004 – 2007)"
+      ]
+    }
+  ],
+  "education": [
+    "A.S. Computer Science, Southern New Hampshire University",
+    "B.S. Computer Science, Oregon State University"
+  ],
+  "certifications": [
+    "CompTIA Security+ CE",
+    "Certified SAFe DevOps Practitioner (SDP)",
+    "Active Secret Clearance"
+  ],
+  "skills": [
+    {
+      "group": "Test automation",
+      "items": [
+        "Selenium WebDriver (Java and C#)",
+        "TestNG",
+        "NUnit",
+        "WebdriverIO",
+        "Cypress",
+        "Appium",
+        "Jest",
+        "page object model",
+        "custom CSS/XPath selector libraries",
+        "self-healing locators"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "Java",
+        "C#",
+        "JavaScript",
+        "Python",
+        "SQL",
+        "PowerShell/Bash"
+      ]
+    },
+    {
+      "group": "API testing",
+      "items": [
+        "REST API and integration testing",
+        "Postman",
+        "SoapUI",
+        "REST Assured",
+        "Swagger/OpenAPI",
+        "data contract testing"
+      ]
+    },
+    {
+      "group": "Database and data validation",
+      "items": [
+        "SQL querying",
+        "SQL Server",
+        "Oracle",
+        "MySQL",
+        "cross-environment data integrity checks"
+      ]
+    },
+    {
+      "group": "CI/CD and environments",
+      "items": [
+        "Jenkins",
+        "GitLab CI",
+        "GitHub Actions",
+        "Git",
+        "GitHub",
+        "Docker",
+        "BrowserStack",
+        "Sauce Labs",
+        "Linux",
+        "flaky test quarantine"
+      ]
+    },
+    {
+      "group": "Test management and defects",
+      "items": [
+        "TestRail",
+        "qTest",
+        "Jira",
+        "Zephyr",
+        "Confluence"
+      ]
+    },
+    {
+      "group": "QA practice",
+      "items": [
+        "Test strategy and planning",
+        "test pyramid",
+        "functional, integration, system, regression, end-to-end and UAT testing",
+        "requirements traceability",
+        "defect triage",
+        "root-cause analysis",
+        "Agile/Scrum",
+        "SAFe"
+      ]
+    },
+    {
+      "group": "Accessibility and performance",
+      "items": [
+        "WCAG 2.1 AA",
+        "axe-core",
+        "Pa11y",
+        "Charles Proxy API performance measurement"
+      ]
+    },
+    {
+      "group": "AI tools",
+      "items": [
+        "LLM-assisted code review",
+        "LLM documentation pipelines",
+        "LLM evaluation harnesses",
+        "structured outputs",
+        "agentic workflows",
+        "prompt engineering"
+      ]
+    }
+  ]
+}

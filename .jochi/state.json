@@ -1,0 +1,73 @@
+{
+  "run_id": "run-002",
+  "workflow": "workflow.json",
+  "params": {},
+  "agent": "opencode",
+  "branch": "jochi/run-002",
+  "step_id": "content",
+  "steps": {
+    "content": {
+      "status": "needs_retry",
+      "findings": [
+        {
+          "owner": "content",
+          "reason": "Missing role: JRA Consultants",
+          "check": "coverage"
+        },
+        {
+          "owner": "content",
+          "reason": "experience company 'TracFone Wireless / Amov International' is not written that way in the resume",
+          "check": "facts"
+        },
+        {
+          "owner": "content",
+          "reason": "experience dates '2004 \u2013 2010' is not written that way in the resume",
+          "check": "facts"
+        },
+        {
+          "owner": "content",
+          "reason": "experience title 'Earlier roles' is not written that way in the resume",
+          "check": "facts"
+        }
+      ],
+      "retrigger_findings": [],
+      "attempt_history": [
+        {
+          "pass": 1,
+          "agent": "opencode",
+          "exit_code": 1,
+          "outcome": "c5f8b0018fa4"
+        }
+      ],
+      "last_failure": "c5f8b0018fa4",
+      "retrigger_failures": {},
+      "failure_counts": {
+        "c5f8b0018fa4": 1
+      }
+    },
+    "build": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    },
+    "review": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    }
+  },
+  "passes": 1,
+  "stop_reason": null,
+  "finished": false,
+  "start_ref": [
+    "main"
+  ]
+}
