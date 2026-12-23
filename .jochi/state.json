@@ -45,16 +45,31 @@
       "failure_counts": {}
     },
     "review": {
-      "status": "pending",
-      "findings": [],
+      "status": "needs_retry",
+      "findings": [
+        {
+          "owner": "review",
+          "reason": "reviews/build.json is missing or invalid: [Errno 2] No such file or directory: 'reviews/build.json'",
+          "check": "verdict"
+        }
+      ],
       "retrigger_findings": [],
-      "attempt_history": [],
-      "last_failure": null,
+      "attempt_history": [
+        {
+          "pass": 4,
+          "agent": "opencode",
+          "exit_code": 1,
+          "outcome": "e886d17b73dc"
+        }
+      ],
+      "last_failure": "e886d17b73dc",
       "retrigger_failures": {},
-      "failure_counts": {}
+      "failure_counts": {
+        "e886d17b73dc": 1
+      }
     }
   },
-  "passes": 3,
+  "passes": 4,
   "stop_reason": null,
   "finished": false,
   "start_ref": [
