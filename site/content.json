@@ -2,7 +2,7 @@
   "name": "Jose de Lima",
   "headline": "Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing",
   "location": "Houston, TX",
-  "summary": "I'm a senior QA engineer with 20+ years of software testing experience across unit, integration, system, regression and user acceptance testing. Since 2011, I've built C# Selenium WebDriver and NUnit automation for database-driven web applications, most recently creating a reusable framework with CI/CD that cut regression cycle time 60%. I write repeatable tests that run in CI with Jenkins and GitLab CI, test APIs and services with Postman and SoapUI, and validate database impacts with SQL across SQL Server, Oracle and MySQL.",
+  "summary": "Senior QA engineer with 20+ years of software testing across unit, integration, system, regression and user acceptance testing. Has built C# Selenium WebDriver and NUnit automation for database-driven web applications since 2011, most recently a reusable C# framework with CI/CD built in that cut regression cycle time 60%. Writes repeatable coded tests that run in CI with Jenkins and GitLab CI, tests APIs and services with Postman and SoapUI, and validates database impacts with SQL across SQL Server, Oracle and MySQL. Logs and tracks defects to resolution, compiles results into reports and dashboards, takes part in code reviews, and coaches engineers on automation. Uses Git and GitHub for source control and works in Agile/Scrum teams. Holds an Active Secret Clearance.",
   "contact": {
     "email": "delimajm@gmail.com",
     "linkedin": "linkedin.com/in/jose-de-lima-aa8a5a23"
@@ -35,7 +35,7 @@
     },
     {
       "title": "QA Engineer",
-      "company": "USAA",
+      "company": "Auto Lending and Banking Platforms, USAA",
       "dates": "Jan 2017 – Jan 2023",
       "highlights": [
         "Reduced manual regression 70% on enterprise lending systems by building CI/CD-integrated JavaScript automation with WebdriverIO, where correctness and auditability were regulatory requirements.",
@@ -62,17 +62,33 @@
       ]
     },
     {
-      "title": "Earlier roles",
-      "company": "TracFone Wireless / Amov International",
-      "dates": "2004 – 2010",
+      "title": "SQA Analyst",
+      "company": "JRA Consultants (Royal Caribbean)",
+      "dates": "2010 – 2011",
       "highlights": [
-        "Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov International (2004 – 2007)"
+        "Kept transaction and API behavior verified through a server upgrade by maintaining QTP automation, and validated SQL-mirror and AS400 data for Celebrity Cruises' first mobile web page and a booking redesign."
+      ]
+    },
+    {
+      "title": "SQA Tester II",
+      "company": "TracFone Wireless",
+      "dates": "2007 – 2010",
+      "highlights": [
+        "Earlier roles: SQA Tester II, TracFone Wireless"
+      ]
+    },
+    {
+      "title": "Senior Testing Specialist",
+      "company": "Amov International",
+      "dates": "2004 – 2007",
+      "highlights": [
+        "Earlier roles: Senior Testing Specialist, Amov International"
       ]
     }
   ],
   "education": [
-    "A.S. Computer Science, Southern New Hampshire University",
-    "B.S. Computer Science, Oregon State University"
+    "A.S. Computer Science, Southern New Hampshire University (graduated 2026, GPA 4.0)",
+    "B.S. Computer Science, Oregon State University (in progress, GPA 4.0)"
   ],
   "certifications": [
     "CompTIA Security+ CE",
@@ -157,7 +173,11 @@
       "items": [
         "Test strategy and planning",
         "test pyramid",
-        "functional, integration, system, regression, end-to-end and UAT testing",
+        "functional",
+        "integration",
+        "system",
+        "regression",
+        "end-to-end and UAT testing",
         "requirements traceability",
         "defect triage",
         "root-cause analysis",
