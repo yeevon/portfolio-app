@@ -5,7 +5,8 @@
   "summary": "Senior QA engineer with 20+ years of software testing across unit, integration, system, regression and user acceptance testing. Has built C# Selenium WebDriver and NUnit automation for database-driven web applications since 2011, most recently a reusable C# framework with CI/CD built in that cut regression cycle time 60%. Writes repeatable coded tests that run in CI with Jenkins and GitLab CI, tests APIs and services with Postman and SoapUI, and validates database impacts with SQL across SQL Server, Oracle and MySQL. Logs and tracks defects to resolution, compiles results into reports and dashboards, takes part in code reviews, and coaches engineers on automation. Uses Git and GitHub for source control and works in Agile/Scrum teams. Holds an Active Secret Clearance.",
   "contact": {
     "email": "delimajm@gmail.com",
-    "linkedin": "linkedin.com/in/jose-de-lima-aa8a5a23"
+    "linkedin": "linkedin.com/in/jose-de-lima-aa8a5a23",
+    "github": "github.com/yeevon"
   },
   "experience": [
     {
@@ -47,42 +48,69 @@
     },
     {
       "title": "QA Engineer",
-      "company": "CAMP Systems International",
-      "dates": "2014 – 2016",
+      "company": "CAMP Systems International, Inc.",
+      "dates": "May 2014 – Oct 2016",
+      "location": "Merrimack, NH · On-site · Full-time",
       "highlights": [
-        "Helped set the automation strategy for enterprise aviation maintenance software by evaluating tooling, building C# Selenium and NUnit coverage with SQL data validation, and running SIT, regression and post-implementation testing with Jira/Zephyr traceability."
+        "Supported enterprise aviation maintenance systems by strengthening test automation, documentation, and Agile testing practices during active product development.",
+        "Built a custom C# Selenium automation framework to support regression and feature testing.",
+        "Helped transition testing workflows to Agile practices and Zephyr-based test management."
+      ],
+      "tags": [
+        "Object-Oriented Programming (OOP) and C#"
       ]
     },
     {
-      "title": "Senior SQA Analyst",
+      "title": "Sr. QA Analyst",
       "company": "Kerzner International",
-      "dates": "2011 – 2014",
+      "dates": "Sep 2011 – Apr 2014",
+      "location": "Plantation, FL",
       "highlights": [
-        "Served as project QA lead and point of contact by writing test plans, coordinating SIT, UAT and post-implementation testing, developing C# Selenium regression automation, and building a web tool UAT testers used to validate data in UAT and staging."
+        "Led quality efforts for customer-facing web and mobile applications in the hospitality domain, coordinating testing across releases with high visibility and operational impact.",
+        "Established QA policies and testing standards for consistent delivery across teams.",
+        "Supported modernization of legacy booking systems while validating integration with AS/400 backends."
+      ],
+      "tags": [
+        "WebdriverIO and Object-Oriented Programming (OOP)"
       ]
     },
     {
       "title": "SQA Analyst",
-      "company": "JRA Consultants (Royal Caribbean)",
-      "dates": "2010 – 2011",
+      "company": "Royal Caribbean International - JRA Consultants",
+      "dates": "Sep 2010 – Sep 2011",
+      "location": "Miramar · Contract",
       "highlights": [
-        "Kept transaction and API behavior verified through a server upgrade by maintaining QTP automation, and validated SQL-mirror and AS400 data for Celebrity Cruises' first mobile web page and a booking redesign."
+        "Led QA execution for high-traffic customer booking and mobile web initiatives in a fast-moving, consumer-facing environment.",
+        "Led QA delivery for Celebrity Cruises’ first mobile web experience.",
+        "Validated booking system redesigns across SQL mirrors and AS/400 integrations."
+      ],
+      "tags": [
+        "SQL and C#"
       ]
     },
     {
       "title": "SQA Tester II",
       "company": "TracFone Wireless",
-      "dates": "2007 – 2010",
+      "dates": "Jun 2007 – Sep 2010",
+      "location": "Doral · Full-time",
       "highlights": [
-        "Earlier roles: SQA Tester II, TracFone Wireless"
+        "Supported large-scale telecom web, IVR, and backend systems through structured manual and automated testing in high-volume environments.",
+        "Built early regression automation using QTP to support large transaction volumes.",
+        "Validated backend data integrity using SQL during integration and regression cycles."
+      ],
+      "tags": [
+        "SQL"
       ]
     },
     {
-      "title": "Senior Testing Specialist",
-      "company": "Amov International",
-      "dates": "2004 – 2007",
+      "title": "Sr. Testing Specialist",
+      "company": "Amov International Teleservices (Verizon Enterprise projects)",
+      "dates": "Jun 2003 – Apr 2007",
+      "location": "Santo Domingo · Full-time",
       "highlights": [
-        "Earlier roles: Senior Testing Specialist, Amov International"
+        "Provided QA support for enterprise telecommunications systems, building a foundation in structured testing, defect management, and cross-team coordination.",
+        "Supported test planning, defect tracking, and release validation.",
+        "Worked within Waterfall and early Extreme Programming environments on long-running enterprise programs."
       ]
     }
   ],

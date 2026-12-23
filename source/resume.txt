@@ -1,6 +1,6 @@
                                     Jose de Lima
     Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing
- Houston, TX | (210) 383-1006 | delimajm@gmail.com | linkedin.com/in/jose-de-lima-aa8a5a23
+ Houston, TX | (210) 383-1006 | delimajm@gmail.com | linkedin.com/in/jose-de-lima-aa8a5a23 | github.com/yeevon
 
 Summary
 Senior QA engineer with 20+ years of software testing across unit, integration, system,
@@ -56,20 +56,30 @@ QA Engineer, Auto Lending and Banking Platforms, USAA | San Antonio, TX | Jan 20
        by training them on framework usage.
    ●​ Gave developers request-level timing data for slow screens by capturing mobile app traffic
        with Charles Proxy and measuring API response performance.
-QA Engineer, CAMP Systems International | 2014 – 2016
-   ●​ Helped set the automation strategy for enterprise aviation maintenance software by
-       evaluating tooling, building C# Selenium and NUnit coverage with SQL data validation,
-       and running SIT, regression and post-implementation testing with Jira/Zephyr traceability.
-Senior SQA Analyst, Kerzner International | 2011 – 2014
-   ●​ Served as project QA lead and point of contact by writing test plans, coordinating SIT,
-       UAT and post-implementation testing, developing C# Selenium regression automation,
-       and building a web tool UAT testers used to validate data in UAT and staging.
-SQA Analyst, JRA Consultants (Royal Caribbean) | 2010 – 2011
-   ●​ Kept transaction and API behavior verified through a server upgrade by maintaining QTP
-       automation, and validated SQL-mirror and AS400 data for Celebrity Cruises' first mobile
-       web page and a booking redesign.
-Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov
-International (2004 – 2007)
+QA Engineer, CAMP Systems International, Inc. | May 2014 – Oct 2016 | Merrimack, NH · On-site · Full-time
+   Supported enterprise aviation maintenance systems by strengthening test automation, documentation, and Agile testing practices during active product development.
+   ●​ Built a custom C# Selenium automation framework to support regression and feature testing.
+   ●​ Helped transition testing workflows to Agile practices and Zephyr-based test management.
+   Skills: Object-Oriented Programming (OOP) and C#
+Sr. QA Analyst, Kerzner International | Sep 2011 – Apr 2014 | Plantation, FL
+   Led quality efforts for customer-facing web and mobile applications in the hospitality domain, coordinating testing across releases with high visibility and operational impact.
+   ●​ Established QA policies and testing standards for consistent delivery across teams.
+   ●​ Supported modernization of legacy booking systems while validating integration with AS/400 backends.
+   Skills: WebdriverIO and Object-Oriented Programming (OOP)
+SQA Analyst, Royal Caribbean International - JRA Consultants | Sep 2010 – Sep 2011 | Miramar · Contract
+   Led QA execution for high-traffic customer booking and mobile web initiatives in a fast-moving, consumer-facing environment.
+   ●​ Led QA delivery for Celebrity Cruises’ first mobile web experience.
+   ●​ Validated booking system redesigns across SQL mirrors and AS/400 integrations.
+   Skills: SQL and C#
+SQA Tester II, TracFone Wireless | Jun 2007 – Sep 2010 | Doral · Full-time
+   Supported large-scale telecom web, IVR, and backend systems through structured manual and automated testing in high-volume environments.
+   ●​ Built early regression automation using QTP to support large transaction volumes.
+   ●​ Validated backend data integrity using SQL during integration and regression cycles.
+   Skills: SQL
+Sr. Testing Specialist, Amov International Teleservices (Verizon Enterprise projects) | Jun 2003 – Apr 2007 | Santo Domingo · Full-time
+   Provided QA support for enterprise telecommunications systems, building a foundation in structured testing, defect management, and cross-team coordination.
+   ●​ Supported test planning, defect tracking, and release validation.
+   ●​ Worked within Waterfall and early Extreme Programming environments on long-running enterprise programs.
 
 Education and Certifications
   ●​ A.S. Computer Science, Southern New Hampshire University (graduated 2026, GPA 4.0)

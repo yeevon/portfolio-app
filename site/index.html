@@ -4,37 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jose de Lima — Senior QA Engineer</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>Jose de Lima</h1>
+  <header id="contact" class="column">
+    <div class="header-top">
+      <h1>Jose de Lima</h1>
+      <div class="contact-links" aria-label="Contact links">
+        <a class="button" href="mailto:delimajm@gmail.com" aria-label="Email delimajm@gmail.com" title="Email">
+          <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"/></svg>
+        </a>
+        <a class="button" href="https://www.linkedin.com/in/jose-de-lima-aa8a5a23" aria-label="LinkedIn" title="LinkedIn">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a class="button" href="https://github.com/yeevon" aria-label="GitHub" title="GitHub">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+        </a>
+      </div>
+    </div>
     <p class="headline">Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing</p>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
   </header>
 
-  <main>
-    <section id="about" class="section about">
+  <nav class="column">
+    <ul>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+  </nav>
+
+  <main class="column">
+    <section id="about" class="section">
       <h2>About</h2>
       <p>Senior QA engineer with 20+ years of software testing across unit, integration, system, regression and user acceptance testing. Has built C# Selenium WebDriver and NUnit automation for database-driven web applications since 2011, most recently a reusable C# framework with CI/CD built in that cut regression cycle time 60%. Writes repeatable coded tests that run in CI with Jenkins and GitLab CI, tests APIs and services with Postman and SoapUI, and validates database impacts with SQL across SQL Server, Oracle and MySQL. Logs and tracks defects to resolution, compiles results into reports and dashboards, takes part in code reviews, and coaches engineers on automation. Uses Git and GitHub for source control and works in Agile/Scrum teams. Holds an Active Secret Clearance.</p>
       <p class="location">Houston, TX</p>
     </section>
 
-    <section id="experience" class="section experience">
+    <section id="experience" class="section">
       <h2>Experience</h2>
       
       <article class="role">
         <h3>Lead Automation Engineer</h3>
-        <p class="company">S-Nimbus (DoD contract)</p>
-        <p class="dates">Oct 2024 – Sep 2026</p>
+        <p class="meta"><span class="company">S-Nimbus (DoD contract)</span><span class="dates">Oct 2024 – Sep 2026</span></p>
         <ul>
           <li>Gave 30+ applications automatic API and UI validation on every deployment by designing and coding reusable Java Selenium automation frameworks and integrating them into Jenkins and GitLab CI pipelines.</li>
           <li>Cut UI suite run time 25% by moving checks out of the UI and down to the API and unit layers, where they run faster and more reliably.</li>
@@ -47,8 +61,7 @@
 
       <article class="role">
         <h3>Senior QA Automation Engineer</h3>
-        <p class="company">Systems Integration & Development (DoD contract)</p>
-        <p class="dates">Jan 2023 – Oct 2024</p>
+        <p class="meta"><span class="company">Systems Integration &amp; Development (DoD contract)</span><span class="dates">Jan 2023 – Oct 2024</span></p>
         <ul>
           <li>Cut regression cycle time 60% by designing and writing a reusable C# Selenium and NUnit framework from scratch with CI/CD built in.</li>
           <li>Validated REST APIs, data contracts and business workflows end to end with Postman and SoapUI, then confirmed SQL Server state across DEV, TEST and UAT.</li>
@@ -60,8 +73,7 @@
 
       <article class="role">
         <h3>QA Engineer</h3>
-        <p class="company">Auto Lending and Banking Platforms, USAA</p>
-        <p class="dates">Jan 2017 – Jan 2023</p>
+        <p class="meta"><span class="company">Auto Lending and Banking Platforms, USAA</span><span class="dates">Jan 2017 – Jan 2023</span></p>
         <ul>
           <li>Reduced manual regression 70% on enterprise lending systems by building CI/CD-integrated JavaScript automation with WebdriverIO, where correctness and auditability were regulatory requirements.</li>
           <li>Let business users check environment readiness and trigger selected regression suites themselves by building a regression status dashboard and web UI.</li>
@@ -73,52 +85,83 @@
 
       <article class="role">
         <h3>QA Engineer</h3>
-        <p class="company">CAMP Systems International</p>
-        <p class="dates">2014 – 2016</p>
+        <p class="meta"><span class="company">CAMP Systems International, Inc.</span><span class="role-location">Merrimack, NH · On-site · Full-time</span><span class="dates">May 2014 – Oct 2016</span></p>
         <ul>
-          <li>Helped set the automation strategy for enterprise aviation maintenance software by evaluating tooling, building C# Selenium and NUnit coverage with SQL data validation, and running SIT, regression and post-implementation testing with Jira/Zephyr traceability.</li>
+          <li>Supported enterprise aviation maintenance systems by strengthening test automation, documentation, and Agile testing practices during active product development.</li>
+          <li>Built a custom C# Selenium automation framework to support regression and feature testing.</li>
+          <li>Helped transition testing workflows to Agile practices and Zephyr-based test management.</li>
+        </ul>
+        <ul class="role-tags">
+          <li>Object-Oriented Programming (OOP) and C#</li>
         </ul>
       </article>
 
       <article class="role">
-        <h3>Senior SQA Analyst</h3>
-        <p class="company">Kerzner International</p>
-        <p class="dates">2011 – 2014</p>
+        <h3>Sr. QA Analyst</h3>
+        <p class="meta"><span class="company">Kerzner International</span><span class="role-location">Plantation, FL</span><span class="dates">Sep 2011 – Apr 2014</span></p>
         <ul>
-          <li>Served as project QA lead and point of contact by writing test plans, coordinating SIT, UAT and post-implementation testing, developing C# Selenium regression automation, and building a web tool UAT testers used to validate data in UAT and staging.</li>
+          <li>Led quality efforts for customer-facing web and mobile applications in the hospitality domain, coordinating testing across releases with high visibility and operational impact.</li>
+          <li>Established QA policies and testing standards for consistent delivery across teams.</li>
+          <li>Supported modernization of legacy booking systems while validating integration with AS/400 backends.</li>
+        </ul>
+        <ul class="role-tags">
+          <li>WebdriverIO and Object-Oriented Programming (OOP)</li>
         </ul>
       </article>
 
       <article class="role">
         <h3>SQA Analyst</h3>
-        <p class="company">JRA Consultants (Royal Caribbean)</p>
-        <p class="dates">2010 – 2011</p>
+        <p class="meta"><span class="company">Royal Caribbean International - JRA Consultants</span><span class="role-location">Miramar · Contract</span><span class="dates">Sep 2010 – Sep 2011</span></p>
         <ul>
-          <li>Kept transaction and API behavior verified through a server upgrade by maintaining QTP automation, and validated SQL-mirror and AS400 data for Celebrity Cruises' first mobile web page and a booking redesign.</li>
+          <li>Led QA execution for high-traffic customer booking and mobile web initiatives in a fast-moving, consumer-facing environment.</li>
+          <li>Led QA delivery for Celebrity Cruises’ first mobile web experience.</li>
+          <li>Validated booking system redesigns across SQL mirrors and AS/400 integrations.</li>
+        </ul>
+        <ul class="role-tags">
+          <li>SQL and C#</li>
         </ul>
       </article>
 
       <article class="role">
         <h3>SQA Tester II</h3>
-        <p class="company">TracFone Wireless</p>
-        <p class="dates">2007 – 2010</p>
+        <p class="meta"><span class="company">TracFone Wireless</span><span class="role-location">Doral · Full-time</span><span class="dates">Jun 2007 – Sep 2010</span></p>
         <ul>
-          <li>Earlier roles: SQA Tester II, TracFone Wireless</li>
+          <li>Supported large-scale telecom web, IVR, and backend systems through structured manual and automated testing in high-volume environments.</li>
+          <li>Built early regression automation using QTP to support large transaction volumes.</li>
+          <li>Validated backend data integrity using SQL during integration and regression cycles.</li>
+        </ul>
+        <ul class="role-tags">
+          <li>SQL</li>
         </ul>
       </article>
 
       <article class="role">
-        <h3>Senior Testing Specialist</h3>
-        <p class="company">Amov International</p>
-        <p class="dates">2004 – 2007</p>
+        <h3>Sr. Testing Specialist</h3>
+        <p class="meta"><span class="company">Amov International Teleservices (Verizon Enterprise projects)</span><span class="role-location">Santo Domingo · Full-time</span><span class="dates">Jun 2003 – Apr 2007</span></p>
         <ul>
-          <li>Earlier roles: Senior Testing Specialist, Amov International</li>
+          <li>Provided QA support for enterprise telecommunications systems, building a foundation in structured testing, defect management, and cross-team coordination.</li>
+          <li>Supported test planning, defect tracking, and release validation.</li>
+          <li>Worked within Waterfall and early Extreme Programming environments on long-running enterprise programs.</li>
         </ul>
       </article>
 
     </section>
 
-    <section id="skills" class="section skills">
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <ul class="plain-list">
+        <li>A.S. Computer Science, Southern New Hampshire University (graduated 2026, GPA 4.0)</li>
+        <li>B.S. Computer Science, Oregon State University (in progress, GPA 4.0)</li>
+      </ul>
+      <h3>Certifications</h3>
+      <ul class="plain-list">
+        <li>CompTIA Security+ CE</li>
+        <li>Certified SAFe DevOps Practitioner (SDP)</li>
+        <li>Active Secret Clearance</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section">
       <h2>Skills</h2>
       
       <div class="skill-group">
@@ -240,32 +283,9 @@
       </div>
 
     </section>
-
-    <section id="education" class="section education">
-      <h2>Education</h2>
-      <ul>
-        <li>A.S. Computer Science, Southern New Hampshire University (graduated 2026, GPA 4.0)</li>
-        <li>B.S. Computer Science, Oregon State University (in progress, GPA 4.0)</li>
-      </ul>
-    </section>
-
-    <section id="certifications" class="section certifications">
-      <h2>Certifications</h2>
-      <ul>
-        <li>CompTIA Security+ CE</li>
-        <li>Certified SAFe DevOps Practitioner (SDP)</li>
-        <li>Active Secret Clearance</li>
-      </ul>
-    </section>
-
-    <section id="contact" class="section contact">
-      <h2>Contact</h2>
-      <p><a href="mailto:delimajm@gmail.com">delimajm@gmail.com</a></p>
-      <p><a href="https://www.linkedin.com/in/jose-de-lima-aa8a5a23">LinkedIn</a></p>
-    </section>
   </main>
 
-  <footer>
+  <footer class="column">
     <p>&copy; 2026 Jose de Lima</p>
   </footer>
 </body>

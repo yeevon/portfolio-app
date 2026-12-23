@@ -10,9 +10,9 @@ Use exactly this shape (all keys required):
   "headline": "...",
   "location": "...",
   "summary": "...",
-  "contact": {"email": "...", "linkedin": "..."},
+  "contact": {"email": "...", "linkedin": "...", "github": "..."},
   "experience": [
-    {"title": "...", "company": "...", "dates": "...", "highlights": ["...", "..."]}
+    {"title": "...", "company": "...", "dates": "...", "location": "...", "highlights": ["...", "..."], "tags": ["..."]}
   ],
   "education": ["..."],
   "certifications": ["..."],
@@ -23,9 +23,9 @@ Use exactly this shape (all keys required):
 Rules:
 
 - Use only what the resume says. Do not invent employers, titles, dates, tools, numbers or claims. Copy employer names, titles and dates exactly as the resume writes them.
-- Include every role under Experience, newest first, including the roles in the "Earlier:" line (give those one highlight that states the role and employer).
-- Each highlight is one sentence taken or lightly shortened from a resume bullet. Keep every number and percentage exactly as written.
+- Include every role under Experience, newest first. When the resume lists a location for a role, include it as `location`; when it lists role tags under "Skills:", include them as `tags`.
+- Each highlight is one sentence taken or lightly shortened from a resume description or bullet. Keep every number and percentage exactly as written.
 - Every skill item must appear in the resume's Technical Skills section. Group them as the resume does.
-- The email and LinkedIn address come from the resume's contact line. Leave the phone number out; this is a public website.
+- The email, LinkedIn and GitHub addresses come from the resume's contact line. Leave the phone number out; this is a public website.
 - Write the summary in first person, two to four sentences, from the resume summary.
 - Valid JSON only, UTF-8, no comments.

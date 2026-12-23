@@ -57,8 +57,8 @@ def layout(page, names, css, fail):
         if after > before + 1:
             fail('headings', f'Heading levels must not skip: an h{after} follows an h{before}')
             break
-    if 'h2' not in names or names.count('h2') < 5:
-        fail('headings', 'Each of the five sections needs its own <h2>')
+    if 'h2' not in names or names.count('h2') < 4:
+        fail('headings', 'Each content section needs its own <h2>')
     classes = {c for _, a in page.tags for c in (a.get('class') or '').split()}
     ids = set(page.ids)
     present = set(names)
@@ -93,9 +93,13 @@ def main():
         wanted = [content['name'], content['headline']] + [content['summary']] + content['education'] + content['certifications']
         for role in content['experience']:
             wanted += [role['title'], role['company'], role['dates']] + role['highlights']
+            if role.get('location'):
+                wanted.append(role['location'])
+            wanted += role.get('tags', [])
         for group in content['skills']:
             wanted += [group['group']] + group['items']
         email, linkedin = content['contact']['email'], content['contact']['linkedin']
+        github = content['contact'].get('github', '')
     except (OSError, ValueError, KeyError, TypeError) as exc:
         fail('content', f'site/content.json is unusable ({exc}); fix it first', owner='content')
         finish(findings)
@@ -128,11 +132,13 @@ def main():
     if 'script' in names:
         fail('external', 'No <script> elements: the page must be plain HTML and CSS')
     for tag, key, value in page.links:
-        if value.startswith(('#', 'mailto:')) or value == 'styles.css':
+        if value.startswith(('#', 'mailto:')) or value in ('styles.css', 'favicon.svg'):
             continue
         if value.startswith(('http://', 'https://')) and norm(linkedin).split('linkedin.com')[-1].strip('/') in norm(value) and 'linkedin.com' in value:
             continue
-        fail('external', f'<{tag} {key}="{value}"> is not allowed; only #anchors, mailto:, styles.css and the LinkedIn address')
+        if github and value.startswith(('http://', 'https://')) and norm(github).strip('/') in norm(value) and 'github.com' in value:
+            continue
+        fail('external', f'<{tag} {key}="{value}"> is not allowed; only #anchors, mailto:, styles.css, favicon.svg, the LinkedIn address and the GitHub address')
     if re.search(r'https?://|@import|url\(', css):
         fail('external', 'styles.css must not load anything external (no http, @import or url())')
     shown = norm(html.unescape(' '.join(page.text)))
