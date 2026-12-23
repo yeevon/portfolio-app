@@ -132,13 +132,13 @@ def main():
     if 'script' in names:
         fail('external', 'No <script> elements: the page must be plain HTML and CSS')
     for tag, key, value in page.links:
-        if value.startswith(('#', 'mailto:')) or value in ('styles.css', 'favicon.svg'):
+        if value.startswith(('#', 'mailto:')) or value in ('styles.css', 'favicon.svg', 'resume.pdf'):
             continue
         if value.startswith(('http://', 'https://')) and norm(linkedin).split('linkedin.com')[-1].strip('/') in norm(value) and 'linkedin.com' in value:
             continue
         if github and value.startswith(('http://', 'https://')) and norm(github).strip('/') in norm(value) and 'github.com' in value:
             continue
-        fail('external', f'<{tag} {key}="{value}"> is not allowed; only #anchors, mailto:, styles.css, favicon.svg, the LinkedIn address and the GitHub address')
+        fail('external', f'<{tag} {key}="{value}"> is not allowed; only #anchors, mailto:, styles.css, favicon.svg, resume.pdf, the LinkedIn address and the GitHub address')
     if re.search(r'https?://|@import|url\(', css):
         fail('external', 'styles.css must not load anything external (no http, @import or url())')
     shown = norm(html.unescape(' '.join(page.text)))

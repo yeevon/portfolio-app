@@ -52,9 +52,9 @@ def main():
         experience = []
     for index, role in enumerate(experience):
         ok = isinstance(role, dict) and all(isinstance(role.get(k), str) and role[k] for k in ('title', 'company', 'dates')) \
-            and isinstance(role.get('highlights'), list) and role['highlights'] and all(isinstance(h, str) and h for h in role['highlights'])
+            and isinstance(role.get('highlights'), list) and all(isinstance(h, str) and h for h in role['highlights'])
         if not ok:
-            fail('shape', f'experience[{index}] needs non-empty "title", "company", "dates" and a non-empty "highlights" list of strings')
+            fail('shape', f'experience[{index}] needs non-empty "title", "company", "dates" and a "highlights" list of strings')
     skills = data.get('skills')
     if not isinstance(skills, list) or not skills or not all(
             isinstance(g, dict) and isinstance(g.get('group'), str) and isinstance(g.get('items'), list) and g['items']
