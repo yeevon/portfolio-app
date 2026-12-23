@@ -1,13 +1,34 @@
 {
+  "version": "1.0",
+  "checkedAt": "2026-12-22T00:00:00Z",
   "findings": [
     {
-      "reason": "Orphaned CSS selectors: The .section.about and other section classes in styles.css are not explicitly used in a structured shared-content-column layout, making them orphaned from any potential multi-column design."
+      "id": 1,
+      "category": "layout",
+      "severity": "medium",
+      "summary": "Orphaned CSS selectors",
+      "reason": "The .section.about and other section classes in styles.css are not explicitly used in a structured shared-content-column layout, making them orphaned from any potential multi-column design.",
+      "location": "site/styles.css",
+      "suggestion": "Restructure CSS to align with a shared content column pattern or remove unused selectors."
     },
     {
-      "reason": "Elements outside shared content column: The body uses max-width with auto margins but lacks a shared content column wrapper structure, causing all elements to be positioned outside any defined shared content column."
+      "id": 2,
+      "category": "layout",
+      "severity": "medium",
+      "summary": "Missing shared content column wrapper",
+      "reason": "The body uses max-width with auto margins but lacks a shared content column wrapper structure, causing all elements to be positioned outside any defined shared content column.",
+      "location": "site/styles.css",
+      "suggestion": "Add a shared-content-column wrapper around main content elements for consistent layout alignment."
     },
     {
-      "reason": "Missing design direction items: The CSS does not implement explicit visual hierarchy through color contrast ratios that meet accessibility standards (WCAG 2.1 AA), and the heading-color for dark mode is pure white (#ffffff) which may cause readability issues against the dark background."
+      "id": 3,
+      "category": "accessibility",
+      "severity": "low",
+      "summary": "Missing design direction items",
+      "reason": "The CSS does not implement explicit visual hierarchy through color contrast ratios that meet accessibility standards (WCAG 2.1 AA), and the heading-color for dark mode is pure white (#ffffff) which may cause readability issues against the dark background.",
+      "location": "site/styles.css",
+      "suggestion": "Review and adjust color custom variables to ensure WCAG 2.1 AA compliance, especially for dark mode headings."
     }
   ]
 }
+
