@@ -1,0 +1,32 @@
+{
+  "parameters": [],
+  "protected": [
+    "checks/**",
+    "prompts/**",
+    "workflow.json",
+    "source/**",
+    "agents.json"
+  ],
+  "steps": [
+    {
+      "id": "content",
+      "prompt": "prompts/content.md",
+      "writes": [
+        "site/content.json"
+      ],
+      "check": "python3 -B checks/check_content.py"
+    },
+    {
+      "id": "build",
+      "after": [
+        "content"
+      ],
+      "prompt": "prompts/build.md",
+      "writes": [
+        "site/index.html",
+        "site/styles.css"
+      ],
+      "check": "python3 -B checks/check_build.py"
+    }
+  ]
+}

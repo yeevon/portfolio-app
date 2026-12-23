@@ -1,0 +1,99 @@
+                                    Jose de Lima
+    Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing
+ Houston, TX | (210) 383-1006 | delimajm@gmail.com | linkedin.com/in/jose-de-lima-aa8a5a23
+
+Summary
+Senior QA engineer with 20+ years of software testing across unit, integration, system,
+regression and user acceptance testing. Has built C# Selenium WebDriver and NUnit
+automation for database-driven web applications since 2011, most recently a reusable C#
+framework with CI/CD built in that cut regression cycle time 60%. Writes repeatable coded tests
+that run in CI with Jenkins and GitLab CI, tests APIs and services with Postman and SoapUI,
+and validates database impacts with SQL across SQL Server, Oracle and MySQL. Logs and
+tracks defects to resolution, compiles results into reports and dashboards, takes part in code
+reviews, and coaches engineers on automation. Uses Git and GitHub for source control and
+works in Agile/Scrum teams. Holds an Active Secret Clearance.
+
+Experience
+Lead Automation Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 2026
+  ●​ Gave 30+ applications automatic API and UI validation on every deployment by designing
+     and coding reusable Java Selenium automation frameworks and integrating them into
+     Jenkins and GitLab CI pipelines.
+  ●​ Cut UI suite run time 25% by moving checks out of the UI and down to the API and unit
+     layers, where they run faster and more reliably.
+  ●​ Gave stakeholders real-time quality status by standardizing defect tracking and QA
+     reporting through TestRail and Jira integration.
+  ●​ Drove system, process and data issues to resolution by performing root-cause analysis
+     and coordinating fixes with development teams.
+  ●​ Led a six-person engineering team while staying hands-on with framework code,
+     debugging, pipeline design and code review.
+  ●​ Flagged defects, standards violations and risk before human review by building an
+     LLM-assisted first-pass code review into CI/CD merge workflows.
+Senior QA Automation Engineer, Systems Integration & Development (DoD contract) |
+Remote | Jan 2023 – Oct 2024
+  ●​ Cut regression cycle time 60% by designing and writing a reusable C# Selenium and
+     NUnit framework from scratch with CI/CD built in.
+  ●​ Validated REST APIs, data contracts and business workflows end to end with Postman
+     and SoapUI, then confirmed SQL Server state across DEV, TEST and UAT.
+  ●​ Caught cross-environment data discrepancies by verifying data integrity across DEV,
+     TEST, UAT and PROD with SQL and escalating mismatches to the owning teams.
+  ●​ Cut new engineer ramp-up time 50% by writing onboarding and technical documentation
+     for the framework.
+  ●​ Led a two-person QA team covering automation, API testing and database validation,
+     partnering with government stakeholders on systems where compliance, data integrity
+     and traceability were critical.
+QA Engineer, Auto Lending and Banking Platforms, USAA | San Antonio, TX | Jan 2017 –
+Jan 2023
+   ●​ Reduced manual regression 70% on enterprise lending systems by building
+       CI/CD-integrated JavaScript automation with WebdriverIO, where correctness and
+       auditability were regulatory requirements.
+   ●​ Let business users check environment readiness and trigger selected regression suites
+       themselves by building a regression status dashboard and web UI.
+   ●​ Helped program stakeholders make release calls by reviewing and prioritizing production
+       defects with them, weighing severity, business impact, release risk and engineering
+       capacity.
+   ●​ Kept defect management and release validation on track by managing an eight-person
+       distributed QA team, and brought 12 delivery teams onto common automation standards
+       by training them on framework usage.
+   ●​ Gave developers request-level timing data for slow screens by capturing mobile app traffic
+       with Charles Proxy and measuring API response performance.
+QA Engineer, CAMP Systems International | 2014 – 2016
+   ●​ Helped set the automation strategy for enterprise aviation maintenance software by
+       evaluating tooling, building C# Selenium and NUnit coverage with SQL data validation,
+       and running SIT, regression and post-implementation testing with Jira/Zephyr traceability.
+Senior SQA Analyst, Kerzner International | 2011 – 2014
+   ●​ Served as project QA lead and point of contact by writing test plans, coordinating SIT,
+       UAT and post-implementation testing, developing C# Selenium regression automation,
+       and building a web tool UAT testers used to validate data in UAT and staging.
+SQA Analyst, JRA Consultants (Royal Caribbean) | 2010 – 2011
+   ●​ Kept transaction and API behavior verified through a server upgrade by maintaining QTP
+       automation, and validated SQL-mirror and AS400 data for Celebrity Cruises' first mobile
+       web page and a booking redesign.
+Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov
+International (2004 – 2007)
+
+Education and Certifications
+  ●​ A.S. Computer Science, Southern New Hampshire University (graduated 2026, GPA 4.0)
+  ●​ B.S. Computer Science, Oregon State University (in progress, GPA 4.0)
+  ●​ CompTIA Security+ CE | Certified SAFe DevOps Practitioner (SDP) | Active Secret
+     Clearance
+
+Technical Skills
+  ●​ Test automation: Selenium WebDriver (Java and C#), TestNG, NUnit, WebdriverIO,
+     Cypress, Appium, Jest, page object model, custom CSS/XPath selector libraries,
+     self-healing locators
+  ●​ Languages: Java, C#, JavaScript, Python, SQL, PowerShell/Bash
+  ●​ API testing: REST API and integration testing, Postman, SoapUI, REST Assured,
+     Swagger/OpenAPI, data contract testing
+  ●​ Database and data validation: SQL querying, SQL Server, Oracle, MySQL,
+     cross-environment data integrity checks
+  ●​ CI/CD and environments: Jenkins, GitLab CI, GitHub Actions, Git, GitHub, Docker,
+     BrowserStack, Sauce Labs, Linux, flaky test quarantine
+●​   Test management and defects: TestRail, qTest, Jira, Zephyr, Confluence
+●​   QA practice: Test strategy and planning, test pyramid, functional, integration, system,
+     regression, end-to-end and UAT testing, requirements traceability, defect triage,
+     root-cause analysis, Agile/Scrum, SAFe
+●​   Accessibility and performance: WCAG 2.1 AA, axe-core, Pa11y, Charles Proxy API
+     performance measurement
+●​   AI tools: LLM-assisted code review, LLM documentation pipelines, LLM evaluation
+     harnesses, structured outputs, agentic workflows, prompt engineering
+
