@@ -1,5 +1,5 @@
                                     Jose de Lima
-    Senior QA Engineer | C# Selenium WebDriver, NUnit, Web and Database Testing
+    Software Engineer | Developer Tools, CI/CD, and LLM Workflows
  Houston, TX | (210) 383-1006 | delimajm@gmail.com | linkedin.com/in/jose-de-lima-aa8a5a23 | github.com/yeevon
 
 Summary
@@ -11,7 +11,7 @@ that run in CI with Jenkins and GitLab CI, tests APIs and services with Postman 
 and validates database impacts with SQL across SQL Server, Oracle and MySQL. Logs and
 tracks defects to resolution, compiles results into reports and dashboards, takes part in code
 reviews, and coaches engineers on automation. Uses Git and GitHub for source control and
-works in Agile/Scrum teams. Holds an Active Secret Clearance.
+works in Agile/Scrum teams. Holds a Current Secret Clearance.
 
 Experience
 Lead Automation Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 2026
