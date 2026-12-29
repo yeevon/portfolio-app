@@ -1,9 +1,0 @@
-{
-  "owner": "project owner",
-  "reason": "Replace the protected site/resume.pdf with the corrected resume so the primary download matches the source resume and approved portfolio content.",
-  "evidence": [
-    "source/resume.txt and plan/content.json list QA Engineer at Systems Integration & Development and 2003–2007 at Amov International.",
-    "Text extracted from site/resume.pdf lists Senior QA Automation Engineer at Systems Integration & Development and 2004–2007 at Amov International.",
-    "The Download resume button in site/index.html links directly to resume.pdf, and the content step cannot modify that protected file."
-  ]
-}
