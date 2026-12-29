@@ -1,6 +1,6 @@
 {
   "parameters": [],
-  "protected": ["checks/**", "prompts/**", "source/**", "workflow.json", "README.md", ".gitignore", "site/Jose-de-Lima-Resume.pdf"],
+  "protected": ["checks/**", ".github/**", "prompts/**", "source/**", "workflow.json", "README.md", ".gitignore", "site/resume.pdf"],
   "steps": [
     {
       "id": "content",

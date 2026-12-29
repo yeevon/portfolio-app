@@ -22,6 +22,7 @@ def shown_strings(content):
     yield from content['certifications']
     for book in content['books']:
         yield from (book['title'], book['author'])
+    yield content['built_with']['text']
 
 
 def main():
@@ -52,7 +53,7 @@ def main():
     problems += [f'Link {h} points nowhere' for h in hrefs if h.startswith('#') and h[1:] not in ids]
     wanted = [content['links'][k] for k in ('email', 'linkedin', 'github')] + [p['url'] for p in content['projects']]
     problems += [f'Link to {url} is missing' for url in wanted if url not in hrefs]
-    if not any(t == 'a' and a.get('href') == 'Jose-de-Lima-Resume.pdf' and 'download' in a for t, a in elements):
+    if not any(t == 'a' and a.get('href') == 'resume.pdf' and 'download' in a for t, a in elements):
         problems.append('The resume download link is missing')
     meta = {a.get('name') for t, a in elements if t == 'meta'}
     problems += [f'<meta name="{n}"> is missing' for n in ('viewport', 'description') if n not in meta]
@@ -72,8 +73,18 @@ def main():
         problems.append(f'Classes not in plan/classes.json: {", ".join(sorted(used - allowed))}')
     marks = [a['data-glance'] for _, a in elements if 'data-glance' in a]
     problems += [f'data-glance="{g}" must appear once, not {marks.count(g)} times' for g in GLANCE if marks.count(g) != 1]
-    if 'sample' not in ''.join(page.section_text.get('books', [])).lower():
-        problems.append('The books section must say its entries are samples')
+    if 'sample' in ''.join(page.section_text.get('books', [])).lower():
+        problems.append('The books are real entries; do not call them samples')
+    shown = squash(''.join(page.section_text.get('books', [])))
+    if shown.count(squash('Reading now')) != sum(b['status'] == 'reading' for b in content['books']):
+        problems.append('Show "Reading now" for each book with status reading, and only those')
+    built = content['built_with']
+    if squash(built['text']) not in squash(''.join(page.section_text.get('built-with', []))):
+        problems.append('#built-with must show the built_with text')
+    if squash(built['text']) not in squash(''.join(page.section_text.get('projects', []))):
+        problems.append('#built-with must be inside #projects')
+    if hrefs.count(built['url']) < 3:
+        problems.append(f'{built["url"]} must be linked from the callout, its project card and the footer')
     finish([{'owner': OWNER, 'reason': p} for p in problems])
 
 

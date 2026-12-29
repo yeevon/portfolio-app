@@ -5,7 +5,11 @@ from common import PHONE, finish, load_or_fail, squash, strings
 
 OWNER = 'content'
 KEYS = {'name', 'title', 'availability', 'location', 'tagline', 'summary', 'facts', 'links', 'experience',
-        'projects', 'skills', 'education', 'certifications', 'books'}
+        'projects', 'skills', 'education', 'certifications', 'books', 'built_with'}
+BOOKS = [('x64 Assembly Language Step-by-Step', 'Jeff Duntemann', 'reading'), ('T-SQL Fundamentals', 'Itzik Ben-Gan', 'read'),
+         ('The Design of Everyday Things', 'Don Norman', 'read'),
+         ('Zen and the Art of Motorcycle Maintenance', 'Robert M. Pirsig', 'read'),
+         ('Grokking Algorithms', 'Aditya Bhargava', 'read')]
 COMPANIES = ('S-Nimbus', 'Systems Integration & Development', 'USAA', 'CAMP Systems International',
              'Kerzner International', 'JRA Consultants', 'TracFone Wireless', 'Amov International')
 PROJECTS = ['https://github.com/yeevon/jochi-loop', 'https://github.com/yeevon/signal-forge']
@@ -50,9 +54,13 @@ def check(content, classes, design, source):
         problems.append('skills needs 4 to 6 groups')
     problems += [f'Skill {item!r} is not worded as in the sources' for group in content['skills']
                  for item in group['items'] if squash(item) not in known]
-    if not 4 <= len(content['books']) <= 6 or any(b['sample'] is not True or b['status'] not in ('read', 'reading')
-                                                 for b in content['books']):
-        problems.append('books needs 4 to 6 entries, each with sample true and status read or reading')
+    if [(b['title'], b['author'], b['status']) for b in content['books']] != BOOKS or any(len(b) != 3 for b in content['books']):
+        problems.append(f'books must be exactly {BOOKS}, in that order, with only title, author and status')
+    if {'value': '20+ years', 'label': 'Working in software'} not in content['facts']:
+        problems.append('facts must include "20+ years" with the label "Working in software"')
+    built = content['built_with']
+    if built['url'] != PROJECTS[0] or 'jochi-loop' not in built['text'] or not 12 <= words(built['text']) <= 30:
+        problems.append(f'built_with needs url {PROJECTS[0]} and a text of 12 to 30 words naming jochi-loop')
     numbers = set(re.findall(r'\d+', source)) | {'0'}
     facts_only = {k: v for k, v in content.items() if k != 'books'}
     for text in strings(facts_only):

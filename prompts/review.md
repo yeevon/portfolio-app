@@ -10,6 +10,6 @@ Write `reviews/site.json`:
 - `scores`: 1 to 5 for `clarity`, `visual_quality`, `readability`, `navigation`, `mobile`
 - `findings`: a list of `{"owner", "reason", "evidence"}`; empty when the site is ready
 
-Report a finding only for a defect worth another round: a fact that `source/` does not support, something missing or broken, overlapping, clipped or misaligned elements, hard-to-read text, a first screen that fails the 20 second test, or a visibly unprofessional or unfinished area. Any score below 4 needs a finding that explains it. Do not report preferences or tiny polish. State what to change, precisely.
+Report a finding only for a defect worth another round: a fact that `source/` does not support, something missing or broken, overlapping, clipped or misaligned elements, hard-to-read text, a first screen that fails the 20 second test, or a visibly unprofessional or unfinished area. Any score below 4 needs a finding that explains it. The owner chose the books, the years label and the jochi-loop callout, so judge only how they are presented. Do not report preferences or tiny polish. State what to change, precisely.
 
 `owner` is `content` for wrong or badly worded content or a flawed brief, `page` for markup, `styles` for appearance and layout.
