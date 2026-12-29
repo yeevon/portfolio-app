@@ -17,7 +17,7 @@ University with a 4.0 GPA. Certified SAFe DevOps Practitioner with an active Sec
 
 
 Experience
-Lead Automation Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 2026
+Senior QA Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 2026
   ● Gave 30+ client applications automated API and UI checks on every deployment by architecting
       reusable object-oriented Java frameworks that run in Jenkins and GitLab CI pipelines.
   ● Flagged defects, standards violations and risk before human review by building an internal tool that
