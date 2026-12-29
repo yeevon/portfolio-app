@@ -1,0 +1,1 @@
+Restored the approved S-Nimbus title, “Senior QA Engineer,” in [plan/content.json](/tmp/jochi-run-005-content-2fea_n8h/plan/content.json). The file matches the approved copy byte for byte. The content check passed, and no other files changed.

@@ -1,10 +1,10 @@
 {
-  "run_id": "run-004",
+  "run_id": "run-005",
   "workflow": "workflow.json",
   "params": {},
   "agent": "codex",
-  "branch": "jochi/run-004",
-  "step_id": null,
+  "branch": "jochi/run-005",
+  "step_id": "page",
   "steps": {
     "content": {
       "status": "passed",
@@ -16,18 +16,6 @@
           "agent": "codex",
           "exit_code": 0,
           "outcome": "pass"
-        },
-        {
-          "pass": 6,
-          "agent": "codex",
-          "exit_code": 1,
-          "outcome": "blocked"
-        },
-        {
-          "pass": 7,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
         }
       ],
       "last_failure": null,
@@ -35,103 +23,45 @@
       "failure_counts": {}
     },
     "page": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 2,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        },
-        {
-          "pass": 8,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "styles": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 3,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        },
-        {
-          "pass": 9,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "shots": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 4,
-          "agent": "command",
-          "exit_code": 0,
-          "outcome": "pass"
-        },
-        {
-          "pass": 10,
-          "agent": "command",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "review": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 5,
-          "agent": "codex",
-          "exit_code": 1,
-          "outcome": "303359c06718",
-          "findings": [
-            {
-              "owner": "content",
-              "reason": "Refresh the resume linked by the primary Download resume button. Set the Systems Integration & Development title to QA Engineer and the Amov International dates to 2003\u20132007. The project owner needs to supply the corrected PDF because site/resume.pdf is protected. (evidence: The desktop and mobile full-page screenshots and source/resume.txt show QA Engineer and 2003\u20132007. Text extracted from site/resume.pdf shows Senior QA Automation Engineer and 2004\u20132007. The button in site/index.html links directly to that PDF.)"
-            }
-          ]
-        },
-        {
-          "pass": 11,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     }
   },
-  "passes": 11,
-  "stop_reason": "complete",
-  "finished": true,
+  "passes": 1,
+  "stop_reason": null,
+  "finished": false,
   "start_ref": [
     "main"
   ],
