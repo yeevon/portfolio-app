@@ -83,6 +83,10 @@ def main():
         problems.append('#built-with must show the built_with text')
     if squash(built['text']) not in squash(''.join(page.section_text.get('projects', []))):
         problems.append('#built-with must be inside #projects')
+    callout = re.search(r'<(\w+)[^>]*\bid="built-with"[^>]*>(.*?)</\1>', html, re.S)
+    links = re.findall(r'<a\b[^>]*>(.*?)</a>', callout[2], re.S) if callout else []
+    if [link.strip() for link in links] != ['jochi-loop']:
+        problems.append('In #built-with, only the word "jochi-loop" must be a link, not the whole sentence')
     if hrefs.count(built['url']) < 3:
         problems.append(f'{built["url"]} must be linked from the callout, its project card and the footer')
     finish([{'owner': OWNER, 'reason': p} for p in problems])

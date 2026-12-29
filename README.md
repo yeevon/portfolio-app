@@ -18,7 +18,7 @@ I supplied the resume, the decisions and the checks. Agents wrote the content, d
 | `shots` | A command takes desktop and mobile screenshots | Layout and text contrast |
 | `review` | A fresh agent judges the screenshots as a recruiter | No open findings, or the work goes back to the step at fault |
 
-It took two runs of 5 passes each: one built the site, and one added my real book list and the jochi-loop note. Every pass is one commit, and the record is in [`.jochi/`](.jochi/progress.md).
+It took three runs of 5 passes each: one built the site, one added my real book list and the jochi-loop note, and one tidied that note's link. Every pass is one commit, and the record is in [`.jochi/`](.jochi/progress.md).
 
 Before publishing, I removed my phone number from the repo's history. That changed the first run's commit hashes, so the `base` hashes in its log no longer match.
 
