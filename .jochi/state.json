@@ -21,6 +21,12 @@
           "agent": "codex",
           "exit_code": 0,
           "outcome": "pass"
+        },
+        {
+          "pass": 6,
+          "agent": "codex",
+          "exit_code": 1,
+          "outcome": "blocked"
         }
       ],
       "last_failure": null,
@@ -102,9 +108,9 @@
       }
     }
   },
-  "passes": 5,
-  "stop_reason": null,
-  "finished": false,
+  "passes": 6,
+  "stop_reason": "blocked",
+  "finished": true,
   "start_ref": [
     "main"
   ],

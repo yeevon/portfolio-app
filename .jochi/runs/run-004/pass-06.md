@@ -1,0 +1,3 @@
+The content check passed, and `plan/content.json` matches the approved copy byte for byte. The three plan files needed no changes.
+
+I recorded the remaining blocker in [blocked.json](/tmp/jochi-run-004-content-38l7rdtu/blocked.json). The project owner needs to replace the protected `site/resume.pdf` with a version that lists **QA Engineer** at Systems Integration & Development and **2003–2007** at Amov International.
