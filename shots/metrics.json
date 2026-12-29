@@ -1,0 +1,112 @@
+{
+  "desktop": {
+    "height": 4673,
+    "scroll_width": 1440,
+    "too_wide": [],
+    "low_contrast": [],
+    "glance": {
+      "name": {
+        "top": 115,
+        "bottom": 184,
+        "visible": true
+      },
+      "title": {
+        "top": 192,
+        "bottom": 230,
+        "visible": true
+      },
+      "availability": {
+        "top": 312,
+        "bottom": 337,
+        "visible": true
+      },
+      "location": {
+        "top": 345,
+        "bottom": 371,
+        "visible": true
+      },
+      "resume": {
+        "top": 395,
+        "bottom": 439,
+        "visible": true
+      },
+      "email": {
+        "top": 408,
+        "bottom": 425,
+        "visible": true
+      },
+      "linkedin": {
+        "top": 408,
+        "bottom": 425,
+        "visible": true
+      },
+      "github": {
+        "top": 408,
+        "bottom": 425,
+        "visible": true
+      },
+      "facts": {
+        "top": 115,
+        "bottom": 420,
+        "visible": true
+      }
+    },
+    "width": 1440,
+    "viewport_height": 900
+  },
+  "mobile": {
+    "height": 7902,
+    "scroll_width": 390,
+    "too_wide": [],
+    "low_contrast": [],
+    "glance": {
+      "name": {
+        "top": 120,
+        "bottom": 166,
+        "visible": true
+      },
+      "title": {
+        "top": 174,
+        "bottom": 209,
+        "visible": true
+      },
+      "availability": {
+        "top": 319,
+        "bottom": 345,
+        "visible": true
+      },
+      "location": {
+        "top": 353,
+        "bottom": 378,
+        "visible": true
+      },
+      "resume": {
+        "top": 402,
+        "bottom": 446,
+        "visible": true
+      },
+      "email": {
+        "top": 466,
+        "bottom": 483,
+        "visible": true
+      },
+      "linkedin": {
+        "top": 466,
+        "bottom": 483,
+        "visible": true
+      },
+      "github": {
+        "top": 466,
+        "bottom": 483,
+        "visible": true
+      },
+      "facts": {
+        "top": 512,
+        "bottom": 829,
+        "visible": true
+      }
+    },
+    "width": 390,
+    "viewport_height": 844
+  }
+}
