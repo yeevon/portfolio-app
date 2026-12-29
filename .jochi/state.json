@@ -4,12 +4,17 @@
   "params": {},
   "agent": "codex",
   "branch": "jochi/run-004",
-  "step_id": "review",
+  "step_id": "content",
   "steps": {
     "content": {
-      "status": "passed",
+      "status": "needs_retry",
       "findings": [],
-      "retrigger_findings": [],
+      "retrigger_findings": [
+        {
+          "owner": "content",
+          "reason": "Refresh the resume linked by the primary Download resume button. Set the Systems Integration & Development title to QA Engineer and the Amov International dates to 2003\u20132007. The project owner needs to supply the corrected PDF because site/resume.pdf is protected. (evidence: The desktop and mobile full-page screenshots and source/resume.txt show QA Engineer and 2003\u20132007. Text extracted from site/resume.pdf shows Senior QA Automation Engineer and 2004\u20132007. The button in site/index.html links directly to that PDF.)"
+        }
+      ],
       "attempt_history": [
         {
           "pass": 1,
@@ -19,11 +24,13 @@
         }
       ],
       "last_failure": null,
-      "retrigger_failures": {},
+      "retrigger_failures": {
+        "review": "303359c06718"
+      },
       "failure_counts": {}
     },
     "page": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
       "attempt_history": [
@@ -39,7 +46,7 @@
       "failure_counts": {}
     },
     "styles": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
       "attempt_history": [
@@ -55,7 +62,7 @@
       "failure_counts": {}
     },
     "shots": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
       "attempt_history": [
@@ -74,13 +81,28 @@
       "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [],
+      "attempt_history": [
+        {
+          "pass": 5,
+          "agent": "codex",
+          "exit_code": 1,
+          "outcome": "303359c06718",
+          "findings": [
+            {
+              "owner": "content",
+              "reason": "Refresh the resume linked by the primary Download resume button. Set the Systems Integration & Development title to QA Engineer and the Amov International dates to 2003\u20132007. The project owner needs to supply the corrected PDF because site/resume.pdf is protected. (evidence: The desktop and mobile full-page screenshots and source/resume.txt show QA Engineer and 2003\u20132007. Text extracted from site/resume.pdf shows Senior QA Automation Engineer and 2004\u20132007. The button in site/index.html links directly to that PDF.)"
+            }
+          ]
+        }
+      ],
       "last_failure": null,
       "retrigger_failures": {},
-      "failure_counts": {}
+      "failure_counts": {
+        "303359c06718": 1
+      }
     }
   },
-  "passes": 4,
+  "passes": 5,
   "stop_reason": null,
   "finished": false,
   "start_ref": [

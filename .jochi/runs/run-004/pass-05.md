@@ -1,0 +1,3 @@
+Reviewed all four screenshots and updated [reviews/site.json](/tmp/jochi-run-004-review-yi0azgj7/reviews/site.json). The check exited with one `content` finding. The downloadable resume still lists the old Systems Integration & Development job title and Amov International start year.
+
+The project owner needs to replace the protected PDF with a version that lists **QA Engineer** and **2003–2007**, matching the site and source resume.
