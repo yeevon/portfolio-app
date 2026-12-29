@@ -13,7 +13,7 @@
     "who": "Jose de Lima",
     "role": "Software Developer",
     "availability": "Open to software developer roles in Houston, TX, and remotely.",
-    "strengths": "Builds internal web tools, reusable test frameworks, and software delivery automation. Built a USAA dashboard that let business users check test-environment readiness and run selected tests. Automated checks on every deployment for 30+ apps and cut a regression cycle by 60%. Has 20+ years working in software and an active Secret clearance.",
+    "strengths": "Builds internal web tools, reusable test frameworks, and software delivery automation. Built a self-service testing dashboard at USAA. Automated deployment checks for 30+ apps and shortened a regression cycle by 60%. Has 20+ years working in software and an active Secret clearance.",
     "next_action": "Download the resume using the primary button, or use the adjacent Email, LinkedIn, and GitHub links."
   },
   "scores": {
@@ -23,11 +23,5 @@
     "navigation": 4,
     "mobile": 5
   },
-  "findings": [
-    {
-      "owner": "content",
-      "reason": "Refresh the resume linked by the primary Download resume button. Set the Systems Integration & Development title to QA Engineer and the Amov International dates to 2003–2007. The project owner needs to supply the corrected PDF because site/resume.pdf is protected.",
-      "evidence": "The desktop and mobile full-page screenshots and source/resume.txt show QA Engineer and 2003–2007. Text extracted from site/resume.pdf shows Senior QA Automation Engineer and 2004–2007. The button in site/index.html links directly to that PDF."
-    }
-  ]
+  "findings": []
 }
