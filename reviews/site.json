@@ -6,15 +6,15 @@
     "shots/mobile-full.png"
   ],
   "reviewed": {
-    "site/index.html": "ebb595039f3ff2b93f738f38b861762e3298e24b7f2d4cdab1e50ff87fc629a1",
-    "site/styles.css": "ffd0d158bcb17b70869fd2e1014ce7da3d773f2212eb8d8ed34e20d377b249d6"
+    "site/index.html": "76221591a27e2b456234ddf3b5a27f9dd6dd9e438df16415f8a4f50e1e12ae10",
+    "site/styles.css": "061e9b0a056c5ae924b2bdf8a8331f319814be35fceed3bd8fea06ed38cd6ea2"
   },
   "glance": {
     "who": "Jose de Lima",
     "role": "Software Developer",
     "availability": "Open to software developer roles in Houston, TX, and remotely.",
-    "strengths": "Builds internal web tools, reusable test frameworks, and automation for software delivery. Has 20+ years of software development experience and an active Secret clearance. Automated checks on every deployment for 30+ apps and shortened a regression cycle by 60%.",
-    "next_action": "Download the resume using the primary button, or use the adjacent Email, LinkedIn, and GitHub links."
+    "strengths": "Builds internal web tools, reusable test frameworks, and software delivery automation. Has worked in software for 20+ years and holds an active Secret clearance. Automated checks on every deployment for 30+ apps and shortened a regression cycle by 60%.",
+    "next_action": "Download the resume using the primary button. Email, LinkedIn, and GitHub links are alongside it."
   },
   "scores": {
     "clarity": 5,
