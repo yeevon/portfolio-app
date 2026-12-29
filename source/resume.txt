@@ -33,7 +33,7 @@ Lead Automation Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 20
       developers and driving fixes to closure.
   ● Raised code quality across a six-person engineering team by reviewing pull requests, mentoring
       engineers and staying hands-on with framework code and pipeline design.
-Senior QA Automation Engineer, Systems Integration & Development (DoD contract) | Remote | Jan
+QA Engineer, Systems Integration & Development (DoD contract) | Remote | Jan
 2023 – Oct 2024
   ● Cut regression cycle time 60% by designing a reusable C# and NUnit framework with CI/CD built
       in.
@@ -68,14 +68,7 @@ SQA Analyst, JRA Consultants (client: Royal Caribbean) | 2010 – 2011
        technical feedback during wireframe, design and HTML development, then leading validation of the
        changes.
 Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov International
-(2004 – 2007)
-
-
-Projects
-Static Site Generator | Python | github.com/yeevon/static-site
-  ● Turned Markdown content into a ready-to-publish website, backed by 117 unit tests, by building a
-       Python generator with an object-oriented node class hierarchy (text, HTML, leaf and parent nodes)
-       and setting up GitHub Pages publishing.
+(2003 – 2007)
 
 
 Education and Certifications
