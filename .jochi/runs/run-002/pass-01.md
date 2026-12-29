@@ -1,0 +1,3 @@
+Completed the `content` step. Updated [content.json](/tmp/jochi-run-002-content-ia6uvaye/plan/content.json) with the owner’s five books, the “20+ years” fact labeled “Working in software,” and the jochi-loop build note. Updated [classes.json](/tmp/jochi-run-002-content-ia6uvaye/plan/classes.json) and [design.md](/tmp/jochi-run-002-content-ia6uvaye/plan/design.md) to specify the Projects callout, footer link, reading statuses, and `resume.pdf` download.
+
+The required content check passed. Only the three plan files changed.

@@ -6,7 +6,7 @@
   "tagline": "I build internal web tools, reusable test frameworks, and automation for software delivery.",
   "summary": "I build software that helps teams check their work and gives business users ways to answer routine questions on their own. At USAA, I built a dashboard that let business users check whether test environments were ready and run selected tests. On Department of Defense contracts, I built reusable test frameworks and tools for reviewing code and keeping documentation current.",
   "facts": [
-    {"value": "20+ years", "label": "Software development experience"},
+    {"value": "20+ years", "label": "Working in software"},
     {"value": "Secret", "label": "Active clearance"},
     {"value": "30+ apps", "label": "Automated checks on every deployment"},
     {"value": "60%", "label": "Shorter regression cycle"}
@@ -132,9 +132,14 @@
   ],
   "certifications": ["Certified SAFe DevOps Practitioner (SDP)", "CompTIA Security+ CE", "Active Secret Clearance"],
   "books": [
-    {"title": "The Pragmatic Programmer", "author": "David Thomas and Andrew Hunt", "status": "read", "sample": true},
-    {"title": "Refactoring", "author": "Martin Fowler", "status": "reading", "sample": true},
-    {"title": "Working Effectively with Legacy Code", "author": "Michael Feathers", "status": "read", "sample": true},
-    {"title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "status": "reading", "sample": true}
-  ]
+    {"title": "x64 Assembly Language Step-by-Step", "author": "Jeff Duntemann", "status": "reading"},
+    {"title": "T-SQL Fundamentals", "author": "Itzik Ben-Gan", "status": "read"},
+    {"title": "The Design of Everyday Things", "author": "Don Norman", "status": "read"},
+    {"title": "Zen and the Art of Motorcycle Maintenance", "author": "Robert M. Pirsig", "status": "read"},
+    {"title": "Grokking Algorithms", "author": "Aditya Bhargava", "status": "read"}
+  ],
+  "built_with": {
+    "text": "AI coding agents built this site through jochi-loop, where each step had to pass an automated check.",
+    "url": "https://github.com/yeevon/jochi-loop"
+  }
 }

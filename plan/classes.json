@@ -26,13 +26,13 @@
   {"name": "experience-company", "purpose": "Paragraph following the role h3 containing the employer and any contract or client qualifier."},
   {"name": "experience-dates", "purpose": "Paragraph in the role header containing the date range."},
   {"name": "highlights", "purpose": "Ul below the role header containing one li per career highlight."},
+  {"name": "built-with", "purpose": "Paragraph with id built-with directly after the Projects heading, containing the build note as a link to the jochi-loop repository."},
   {"name": "card-grid", "purpose": "Div containing two project articles, the skill group divs, or the two education and certification divs."},
   {"name": "card", "purpose": "Project article or skill, education, or certification div containing an h3 and the supporting text or list."},
   {"name": "project-tech", "purpose": "Ul inside a project card containing one li for each technology."},
   {"name": "detail-list", "purpose": "Ul inside a skill, education, or certification card containing one li per supplied entry."},
-  {"name": "sample-note", "purpose": "Paragraph under the Books h2 explaining that the entries and statuses are examples."},
-  {"name": "book-list", "purpose": "Ul in the Books section containing one li per sample book."},
-  {"name": "book-item", "purpose": "Li containing the sample book title h3, author paragraph, and sample status paragraph."},
-  {"name": "book-status", "purpose": "Paragraph inside a sample book item containing the sample status label and value."},
-  {"name": "site-footer", "purpose": "Page footer element containing a shared-width div with a Back to top link."}
+  {"name": "book-list", "purpose": "Ul in the Books section containing one li per book in the owner's list."},
+  {"name": "book-item", "purpose": "Li containing the book title h3, author paragraph, and reading status paragraph."},
+  {"name": "book-status", "purpose": "Paragraph inside a book item containing the text Reading now or Read."},
+  {"name": "site-footer", "purpose": "Page footer element containing a shared-width div with Back to top and Built with jochi-loop links."}
 ]
