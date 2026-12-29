@@ -1,3 +1,4 @@
+import json
 import re
 from pathlib import Path
 
@@ -84,6 +85,10 @@ def main():
         problems = check(content, classes, design, source)
     except (KeyError, TypeError, AttributeError) as exc:
         problems = [f'A plan file does not have the required shape: {type(exc).__name__} {exc}']
+    approved = json.loads(Path('checks/approved-content.json').read_text(encoding='utf-8'))
+    if content != approved:
+        changed = sorted(k for k in approved if not isinstance(content, dict) or content.get(k) != approved[k])
+        problems.append(f'The owner approved the wording in checks/approved-content.json; restore it exactly. Changed: {changed}')
     finish([{'owner': OWNER, 'reason': p} for p in problems])
 
 
