@@ -1,10 +1,10 @@
 {
-  "run_id": "run-002",
+  "run_id": "run-003",
   "workflow": "workflow.json",
   "params": {},
   "agent": "codex",
-  "branch": "jochi/run-002",
-  "step_id": null,
+  "branch": "jochi/run-003",
+  "step_id": "page",
   "steps": {
     "content": {
       "status": "passed",
@@ -23,73 +23,45 @@
       "failure_counts": {}
     },
     "page": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 2,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "styles": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 3,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "shots": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 4,
-          "agent": "command",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     },
     "review": {
-      "status": "passed",
+      "status": "pending",
       "findings": [],
       "retrigger_findings": [],
-      "attempt_history": [
-        {
-          "pass": 5,
-          "agent": "codex",
-          "exit_code": 0,
-          "outcome": "pass"
-        }
-      ],
+      "attempt_history": [],
       "last_failure": null,
       "retrigger_failures": {},
       "failure_counts": {}
     }
   },
-  "passes": 5,
-  "stop_reason": "complete",
-  "finished": true,
+  "passes": 1,
+  "stop_reason": null,
+  "finished": false,
   "start_ref": [
     "main"
   ],

@@ -1,0 +1,1 @@
+The `content` step passed its required check. No edits were needed. `plan/content.json` matches the approved copy byte for byte, all 36 planned classes match the existing page, and the design brief already covers the requested layout and jochi-loop callout.
