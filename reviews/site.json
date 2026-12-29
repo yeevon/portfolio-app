@@ -6,15 +6,15 @@
     "shots/mobile-full.png"
   ],
   "reviewed": {
-    "site/index.html": "d4e9622e286d84f93dfdf1d576493a3e3b102bccf421f333770cc64690dcfe92",
+    "site/index.html": "46d63ae841db08eda28f06746a59a3dccabfbf7f5f7d0bbf6597b4948539415a",
     "site/styles.css": "061e9b0a056c5ae924b2bdf8a8331f319814be35fceed3bd8fea06ed38cd6ea2"
   },
   "glance": {
     "who": "Jose de Lima",
     "role": "Software Developer",
     "availability": "Open to software developer roles in Houston, TX, and remotely.",
-    "strengths": "Builds internal web tools, reusable test frameworks, and software delivery automation. Built a self-service testing dashboard at USAA. Automated deployment checks for 30+ apps and shortened a regression cycle by 60%. Has 20+ years working in software and an active Secret clearance.",
-    "next_action": "Download the resume using the primary button, or use the adjacent Email, LinkedIn, and GitHub links."
+    "strengths": "Builds internal web tools, reusable test frameworks, and software delivery automation. Built a USAA dashboard that lets business users check test environment readiness and run selected tests. Automated checks on every deployment for 30+ apps and shortened a regression cycle by 60%. Has 20+ years working in software and an active Secret clearance.",
+    "next_action": "Download the resume. Email, LinkedIn, and GitHub are alongside the download button."
   },
   "scores": {
     "clarity": 5,

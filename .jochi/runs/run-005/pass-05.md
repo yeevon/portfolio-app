@@ -1,0 +1,3 @@
+Reviewed all four screenshots and checked the site’s claims against the supplied sources. The desktop first screen passes the 20-second recruiter test, and the mobile layout is readable without clipping or overlap.
+
+Recorded the scores and current file hashes in [reviews/site.json](/tmp/jochi-run-005-review-b0ghnyk6/reviews/site.json). No findings warranted another round. The required review check passed.
