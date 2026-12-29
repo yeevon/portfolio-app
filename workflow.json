@@ -1,0 +1,40 @@
+{
+  "parameters": [],
+  "protected": ["checks/**", "prompts/**", "source/**", "workflow.json", "README.md", ".gitignore", "site/Jose-de-Lima-Resume.pdf"],
+  "steps": [
+    {
+      "id": "content",
+      "prompt": "prompts/content.md",
+      "writes": ["plan/content.json", "plan/classes.json", "plan/design.md"],
+      "check": "python3 -B checks/check_content.py"
+    },
+    {
+      "id": "page",
+      "after": ["content"],
+      "prompt": "prompts/page.md",
+      "writes": ["site/index.html"],
+      "check": "python3 -B checks/check_page.py"
+    },
+    {
+      "id": "styles",
+      "after": ["content"],
+      "prompt": "prompts/styles.md",
+      "writes": ["site/styles.css"],
+      "check": "python3 -B checks/check_styles.py"
+    },
+    {
+      "id": "shots",
+      "after": ["page", "styles"],
+      "run": "python3 -B checks/shoot.py",
+      "writes": ["shots/*.png", "shots/metrics.json"],
+      "check": "python3 -B checks/check_layout.py"
+    },
+    {
+      "id": "review",
+      "after": ["shots"],
+      "prompt": "prompts/review.md",
+      "writes": ["reviews/site.json"],
+      "check": "python3 -B checks/check_review.py"
+    }
+  ]
+}

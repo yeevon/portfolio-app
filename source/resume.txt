@@ -1,0 +1,96 @@
+                                       Jose de Lima
+   Software Developer | Java, C# and Python | Business Process Automation and Client-Facing
+                                          Problem Solving
+    Houston, TX | delimajm@gmail.com | linkedin.com/in/jose-de-lima-aa8a5a23 |
+                                         github.com/yeevon
+
+
+Summary
+Software developer and problem solver with 20+ years turning business needs into working software:
+reusable Java and C# frameworks, internal web tools that non-engineers use every day, CI/CD pipelines
+and LLM-powered developer tooling. Has delivered as a contractor for Department of Defense programs
+and for Royal Caribbean through JRA Consultants, working side by side with client stakeholders on
+systems where compliance, data integrity and traceability mattered. Spent six years on USAA's auto
+lending and banking workflows, has led teams of two to eight, and has trained 12 delivery teams on new
+tools. Learns new platforms fast and enjoys it. Finishing a B.S. in Computer Science at Oregon State
+University with a 4.0 GPA. Certified SAFe DevOps Practitioner with an active Secret clearance.
+
+
+Experience
+Lead Automation Engineer, S-Nimbus (DoD contract) | Remote | Oct 2024 – Sep 2026
+  ● Gave 30+ client applications automated API and UI checks on every deployment by architecting
+      reusable object-oriented Java frameworks that run in Jenkins and GitLab CI pipelines.
+  ● Flagged defects, standards violations and risk before human review by building an internal tool that
+      sends code changes to an LLM for first-pass review inside CI/CD merge workflows.
+  ● Kept technical documentation current on every merge, meeting the client's documentation
+      standards, by building a pipeline that extracts Java class metadata and Javadocs and publishes
+      standardized Markdown docs to Confluence.
+  ● Cut new project setup time 40% by building configurable templates and developer-facing tools that
+      standardized implementation patterns across applications.
+  ● Cut pipeline run time 25% by moving checks out of the browser and down to the API and unit
+      layers.
+  ● Resolved system, process and data failures across 30+ applications by tracing root causes with
+      developers and driving fixes to closure.
+  ● Raised code quality across a six-person engineering team by reviewing pull requests, mentoring
+      engineers and staying hands-on with framework code and pipeline design.
+Senior QA Automation Engineer, Systems Integration & Development (DoD contract) | Remote | Jan
+2023 – Oct 2024
+  ● Cut regression cycle time 60% by designing a reusable C# and NUnit framework with CI/CD built
+      in.
+  ● Confirmed REST APIs, data contracts and business workflows behaved end to end across DEV,
+      TEST and UAT by testing with Postman and SoapUI and verifying SQL Server database state.
+  ● Kept government stakeholders confident in releases on systems where compliance and traceability
+      were critical by partnering with them directly and catching cross-environment data discrepancies
+      with SQL before release.
+  ● Cut new engineer ramp-up time 50% by writing onboarding and technical documentation while
+      leading a two-person team.
+QA Engineer, Auto Lending and Banking Platforms, USAA | San Antonio, TX | Jan 2017 – Jan 2023
+  ● Let non-engineering business users check environment readiness and trigger selected regression
+       suites on their own by building and shipping a business-facing status web application and
+       dashboard.
+   ● Reduced manual regression 70% by building CI/CD-integrated JavaScript automation with
+       WebdriverIO for lending workflows where correctness and auditability were regulatory
+       requirements.
+   ● Focused fixes where they mattered most to the business by prioritizing production defects with
+       program stakeholders, weighing severity, business impact and release risk.
+   ● Raised engineering standards across 12 delivery teams by managing an eight-person distributed
+       team, piloting new tools and training teams to adopt them.
+   ● Caught defects earlier in the lifecycle by partnering with developers on Jest unit testing.
+QA Engineer, CAMP Systems International | 2014 – 2016
+   ● Gave enterprise aviation maintenance software repeatable regression coverage by building C#
+       Selenium and NUnit tooling with SQL data validation, working directly with the development team
+       on user stories while helping move engineering workflows to Agile.
+Senior SQA Analyst, Kerzner International | 2011 – 2014
+   ● Gave business and UAT testers a self-service way to validate data in UAT and staging by building
+       a web tool with SQL-backed checks.
+SQA Analyst, JRA Consultants (client: Royal Caribbean) | 2010 – 2011
+   ● Shaped customer-facing web and mobile changes for a consulting client by giving analysis and
+       technical feedback during wireframe, design and HTML development, then leading validation of the
+       changes.
+Earlier: SQA Tester II, TracFone Wireless (2007 – 2010); Senior Testing Specialist, Amov International
+(2004 – 2007)
+
+
+Projects
+Static Site Generator | Python | github.com/yeevon/static-site
+  ● Turned Markdown content into a ready-to-publish website, backed by 117 unit tests, by building a
+       Python generator with an object-oriented node class hierarchy (text, HTML, leaf and parent nodes)
+       and setting up GitHub Pages publishing.
+
+
+Education and Certifications
+  ● B.S. Computer Science, Minor in Mathematics, Oregon State University (in progress) | GPA 4.0
+  ● A.S. Computer Science, Southern New Hampshire University (graduated 2026) | GPA 4.0
+  ● Certified SAFe DevOps Practitioner (SDP) | CompTIA Security+ CE | Active Secret Clearance
+
+Technical Skills
+  ● Languages: Java, C#, Python, JavaScript, SQL, Bash/PowerShell, C++ (coursework)
+  ● Development: object-oriented design, REST APIs, Swagger/OpenAPI, unit testing (NUnit,
+      TestNG, Jest, unittest), debugging and root-cause analysis, code review
+  ● Business process and data: business workflow validation, internal tools for business users, SQL
+     Server, MySQL, Oracle, data integrity checks
+  ● AI and automation: LLM API integration, LLM code review and documentation pipelines in CI/CD,
+     Selenium, WebdriverIO
+  ● CI/CD and tools: Jenkins, GitLab CI, GitHub Actions, Git, Docker, Jira, Confluence
+  ● Practices: Agile, Scrum and SAFe, user story work with developers and stakeholders, technical
+     documentation, team leadership and training
