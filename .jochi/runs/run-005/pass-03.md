@@ -1,0 +1,1 @@
+The existing `site/styles.css` matches the design brief and styles every planned class. The prescribed styles check passed. No files changed.
