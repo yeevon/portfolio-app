@@ -1,0 +1,1 @@
+The required styles check passed. The existing `site/styles.css` already fits the design brief and current HTML, so no files changed. Browser layout was not rerun during this pass.

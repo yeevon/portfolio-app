@@ -4,7 +4,7 @@
   "params": {},
   "agent": "codex",
   "branch": "jochi/run-004",
-  "step_id": "styles",
+  "step_id": "shots",
   "steps": {
     "content": {
       "status": "passed",
@@ -59,12 +59,18 @@
       "failure_counts": {}
     },
     "styles": {
-      "status": "pending",
+      "status": "passed",
       "findings": [],
       "retrigger_findings": [],
       "attempt_history": [
         {
           "pass": 3,
+          "agent": "codex",
+          "exit_code": 0,
+          "outcome": "pass"
+        },
+        {
+          "pass": 9,
           "agent": "codex",
           "exit_code": 0,
           "outcome": "pass"
@@ -115,7 +121,7 @@
       }
     }
   },
-  "passes": 8,
+  "passes": 9,
   "stop_reason": null,
   "finished": false,
   "start_ref": [
