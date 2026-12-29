@@ -1,0 +1,140 @@
+{
+  "name": "Jose de Lima",
+  "title": "Software Developer",
+  "availability": "Open to software developer roles",
+  "location": "Houston, TX, and remote",
+  "tagline": "I build internal web tools, reusable test frameworks, and automation for software delivery.",
+  "summary": "I build software that helps teams check their work and gives business users ways to answer routine questions on their own. At USAA, I built a dashboard that let business users check whether test environments were ready and run selected tests. On Department of Defense contracts, I built reusable test frameworks and tools for reviewing code and keeping documentation current.",
+  "facts": [
+    {"value": "20+ years", "label": "Software development experience"},
+    {"value": "Secret", "label": "Active clearance"},
+    {"value": "30+ apps", "label": "Automated checks on every deployment"},
+    {"value": "60%", "label": "Shorter regression cycle"}
+  ],
+  "links": {
+    "email": "mailto:delimajm@gmail.com",
+    "linkedin": "https://linkedin.com/in/jose-de-lima-aa8a5a23",
+    "github": "https://github.com/yeevon"
+  },
+  "experience": [
+    {
+      "role": "Lead Automation Engineer",
+      "company": "S-Nimbus (DoD contract)",
+      "dates": "Oct 2024 – Sep 2026",
+      "highlights": [
+        "Gave 30+ client applications API and UI checks on every deployment by building reusable Java frameworks that run in Jenkins and GitLab CI.",
+        "Cut new project setup time 40% with configurable templates and tools that standardized implementation across applications.",
+        "Cut pipeline run time 25% by moving checks from the browser to the API and unit layers.",
+        "Flagged defects, standards violations, and risks before human review by integrating an LLM code review tool into CI/CD merge workflows."
+      ]
+    },
+    {
+      "role": "Senior QA Automation Engineer",
+      "company": "Systems Integration & Development (DoD contract)",
+      "dates": "Jan 2023 – Oct 2024",
+      "highlights": [
+        "Cut regression cycle time 60% by building a reusable C# and NUnit framework with CI/CD integration.",
+        "Verified REST APIs, data contracts, and business workflows across DEV, TEST, and UAT using Postman, SoapUI, and SQL Server.",
+        "Caught cross-environment data discrepancies before release with SQL and worked directly with government stakeholders.",
+        "Cut new engineer ramp-up time 50% by writing onboarding and technical documentation while leading a two-person team."
+      ]
+    },
+    {
+      "role": "QA Engineer, Auto Lending and Banking Platforms",
+      "company": "USAA",
+      "dates": "Jan 2017 – Jan 2023",
+      "highlights": [
+        "Enabled business users to check environment readiness and run selected regression suites on their own by building and shipping a web dashboard.",
+        "Reduced manual regression 70% by building WebdriverIO automation in JavaScript and integrating it into CI/CD for lending workflows.",
+        "Trained 12 delivery teams to adopt new tools while managing an eight-person distributed team."
+      ]
+    },
+    {
+      "role": "QA Engineer",
+      "company": "CAMP Systems International",
+      "dates": "2014 – 2016",
+      "highlights": [
+        "Gave aviation maintenance software repeatable regression coverage by building C# tooling with Selenium, NUnit, and SQL data validation."
+      ]
+    },
+    {
+      "role": "Senior SQA Analyst",
+      "company": "Kerzner International",
+      "dates": "2011 – 2014",
+      "highlights": [
+        "Gave business and UAT testers a way to validate data themselves in UAT and staging by building a web tool with SQL-backed checks."
+      ]
+    },
+    {
+      "role": "SQA Analyst",
+      "company": "JRA Consultants (client: Royal Caribbean)",
+      "dates": "2010 – 2011",
+      "highlights": [
+        "Shaped customer-facing web and mobile changes through wireframe, design, and HTML feedback, then led validation."
+      ]
+    },
+    {
+      "role": "SQA Tester II",
+      "company": "TracFone Wireless",
+      "dates": "2007 – 2010",
+      "highlights": []
+    },
+    {
+      "role": "Senior Testing Specialist",
+      "company": "Amov International",
+      "dates": "2004 – 2007",
+      "highlights": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "jochi-loop",
+      "url": "https://github.com/yeevon/jochi-loop",
+      "description": "Runs AI coding agents in fresh sessions and uses checks you define to decide if a workflow step should advance, retry, or send work back. It limits what each step can change and records each pass in Git for review.",
+      "tech": ["Python", "Git"]
+    },
+    {
+      "name": "signal-forge",
+      "url": "https://github.com/yeevon/signal-forge",
+      "description": "A web app for uploading engineering test CSVs with run details, searching by filename or run details, and downloading the original files. It keeps files and their context together. I built it with AI guidance and delegated some implementation tasks.",
+      "tech": ["React", "Vite", "Python", "FastAPI", "PostgreSQL"]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": ["Java", "C#", "Python", "JavaScript", "SQL", "Bash/PowerShell", "C++ (coursework)"]
+    },
+    {
+      "group": "Development",
+      "items": ["object-oriented design", "REST APIs", "Swagger/OpenAPI", "unit testing (NUnit, TestNG, Jest, unittest)", "debugging and root-cause analysis", "code review"]
+    },
+    {
+      "group": "Business process and data",
+      "items": ["business workflow validation", "internal tools for business users", "SQL Server", "MySQL", "Oracle", "data integrity checks"]
+    },
+    {
+      "group": "AI and automation",
+      "items": ["LLM API integration", "LLM code review and documentation pipelines in CI/CD", "Selenium", "WebdriverIO"]
+    },
+    {
+      "group": "CI/CD and tools",
+      "items": ["Jenkins", "GitLab CI", "GitHub Actions", "Git", "Docker", "Jira", "Confluence"]
+    },
+    {
+      "group": "Practices",
+      "items": ["Agile", "Scrum and SAFe", "user story work with developers and stakeholders", "technical documentation", "team leadership and training"]
+    }
+  ],
+  "education": [
+    "B.S. Computer Science, Minor in Mathematics, Oregon State University (in progress) | GPA 4.0",
+    "A.S. Computer Science, Southern New Hampshire University (graduated 2026) | GPA 4.0"
+  ],
+  "certifications": ["Certified SAFe DevOps Practitioner (SDP)", "CompTIA Security+ CE", "Active Secret Clearance"],
+  "books": [
+    {"title": "The Pragmatic Programmer", "author": "David Thomas and Andrew Hunt", "status": "read", "sample": true},
+    {"title": "Refactoring", "author": "Martin Fowler", "status": "reading", "sample": true},
+    {"title": "Working Effectively with Legacy Code", "author": "Michael Feathers", "status": "read", "sample": true},
+    {"title": "Designing Data-Intensive Applications", "author": "Martin Kleppmann", "status": "reading", "sample": true}
+  ]
+}

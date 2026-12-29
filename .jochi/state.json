@@ -1,0 +1,69 @@
+{
+  "run_id": "run-001",
+  "workflow": "workflow.json",
+  "params": {},
+  "agent": "codex",
+  "branch": "jochi/run-001",
+  "step_id": "page",
+  "steps": {
+    "content": {
+      "status": "passed",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [
+        {
+          "pass": 1,
+          "agent": "codex",
+          "exit_code": 0,
+          "outcome": "pass"
+        }
+      ],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    },
+    "page": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    },
+    "styles": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    },
+    "shots": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    },
+    "review": {
+      "status": "pending",
+      "findings": [],
+      "retrigger_findings": [],
+      "attempt_history": [],
+      "last_failure": null,
+      "retrigger_failures": {},
+      "failure_counts": {}
+    }
+  },
+  "passes": 1,
+  "stop_reason": null,
+  "finished": false,
+  "start_ref": [
+    "main"
+  ],
+  "computed": {}
+}
