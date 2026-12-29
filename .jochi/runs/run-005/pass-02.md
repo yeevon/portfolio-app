@@ -1,0 +1,1 @@
+Updated the S-Nimbus role in [site/index.html](/tmp/jochi-run-005-page-jplrfubz/site/index.html:74) to “Senior QA Engineer,” matching `plan/content.json`. The required page check passed.
