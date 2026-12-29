@@ -1,6 +1,6 @@
 {
   "desktop": {
-    "height": 4673,
+    "height": 4855,
     "scroll_width": 1440,
     "too_wide": [],
     "low_contrast": [],
@@ -47,7 +47,7 @@
       },
       "facts": {
         "top": 115,
-        "bottom": 420,
+        "bottom": 395,
         "visible": true
       }
     },
@@ -55,7 +55,7 @@
     "viewport_height": 900
   },
   "mobile": {
-    "height": 7902,
+    "height": 8084,
     "scroll_width": 390,
     "too_wide": [],
     "low_contrast": [],
@@ -102,7 +102,7 @@
       },
       "facts": {
         "top": 512,
-        "bottom": 829,
+        "bottom": 803,
         "visible": true
       }
     },
